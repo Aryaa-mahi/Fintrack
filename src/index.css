@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;750&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Remap colors to establish the Geometric Balance Dark Mode Slate & Emerald system */
+  --color-neutral-50: #0a0a0b;       /* Pure Backdrop - absolute dark space */
+  --color-neutral-100: #141416;      /* Secondary panels & row stripes */
+  --color-neutral-150: #1e1e22;      /* Embedded input backgrounds */
+  --color-neutral-200: #27272a;      /* Slate Borders */
+  --color-neutral-250: #2f2f35;
+  --color-neutral-300: #3f3f46;
+  --color-neutral-400: #a1a1aa;      /* Medium light labels */
+  --color-neutral-500: #71717a;      /* Subtext muted notes */
+  --color-neutral-550: #a1a1aa;
+  --color-neutral-600: #e4e4e7;      /* Clear medium labels */
+  --color-neutral-700: #f4f4f5;      /* Secondary texts */
+  --color-neutral-800: #ffffff;      /* High contrast captions */
+  --color-neutral-900: #ffffff;      /* Absolute bold text elements */
+
+  --color-white: #141416;            /* Main container/card surfaces */
+
+  --color-emerald-50: #13271c;       /* Muted Emerald badges */
+  --color-emerald-100: #193e28;
+  --color-emerald-500: #10b981;      /* Bright Highlight Accent */
+  --color-emerald-600: #10b981;      /* Vibrant green triggers */
+  --color-emerald-700: #34d399;      
+}
+
+/* Base custom styles of Geometric Balance Theme */
+@layer base {
+  html, body {
+    background-color: #0a0a0b !important;
+    color: #f4f4f5 !important;
+    font-family: "Inter", sans-serif;
+    letter-spacing: -0.01em;
+  }
+
+  h1, h2, h3, h4, th, .font-display {
+    font-family: "Space Grotesk", sans-serif !important;
+    letter-spacing: -0.02em;
+    color: #ffffff !important;
+  }
+
+  /* Force standard background classes to adapt to Geometric dark surfaces */
+  .bg-white, .bg-neutral-50, .bg-neutral-100/50 {
+    background-color: #141416 !important;
+    border-color: #27272a !important;
+  }
+
+  .bg-neutral-50\/50, .bg-neutral-50 {
+    background-color: #0a0a0b !important;
+  }
+
+  /* Make sure borders always rendering in high contrast flat slate color */
+  border, .border-neutral-200, .border-b, .border-t, .border-l, .border-r, .border-dashed {
+    border-color: #27272a !important;
+  }
+
+  /* Flat custom designs for form inputs & filters */
+  input, select, textarea {
+    background-color: #0a0a0b !important;
+    border-color: #27272a !important;
+    color: #ffffff !important;
+    border-style: solid;
+    border-width: 1px;
+  }
+
+  input:focus, select:focus, textarea:focus {
+    border-color: #10b981 !important;
+    box-shadow: 0 0 0 1px #10b981 !important;
+    outline: none !important;
+  }
+
+  option {
+    background-color: #141416 !important;
+    color: #ffffff !important;
+  }
+
+  /* Custom styling for standard dialog wrappers */
+  .fixed.bg-white, .fixed .bg-white {
+    background-color: #141416 !important;
+    border: 1px solid #27272a !important;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7) !important;
+  }
+
+  /* Modern custom scrollbar styling */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0a0a0b;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #27272a;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #3f3f46;
+  }
+}
