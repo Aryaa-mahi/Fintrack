@@ -339,7 +339,7 @@ export default function LandingPage({ onGetStarted }: LandingPageProps) {
                     <button
                       type="button"
                       onClick={() => {
-                        navigator.clipboard.writeText('mahimakushwaha00@okaxis');
+                        navigator.clipboard.writeText('mahimakushwaha00@oksbi');
                         alert('UPI ID copied to clipboard!');
                       }}
                       className="p-1 rounded bg-neutral-100 text-neutral-500 hover:text-emerald-600 cursor-pointer transition select-none shrink-0"
